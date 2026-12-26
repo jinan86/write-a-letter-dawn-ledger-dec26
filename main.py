@@ -19,7 +19,10 @@ Letter number 266, code 23BC40"""
 def validate(text):
     assert 0 < len(text) <= 1000, len(text)
     assert "Dawn Ledger" in text
+    assert "The Postman, 62 out of 100" in text
+    assert "My person took another one for mine." in text
     assert text.endswith("Letter number 266, code 23BC40")
+    assert text == text.strip(), "entry text must have no outer whitespace"
     return text
 
 
